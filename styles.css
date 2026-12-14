@@ -1,1 +1,35 @@
 /*  your css code here. If applicable */
+body {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 10px 0;
+    background-color: #cad5ca;
+    font-family: Verdana, sans-serif;
+}
+
+.imageContainer {
+    margin-bottom: 20px;
+}
+
+.imageContainer img {
+    max-width: 100%;
+}
+
+table {
+    margin: 0 auto;
+}
+
+td {
+    padding: 8px;
+    font-size: 15px;
+}
+
+td img {
+    width: 100%;
+    display: block;
+}
+
+.text {
+    text-align: center;
+    line-height: 1.5;
+}
